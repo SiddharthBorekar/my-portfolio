@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/my-portfolio/static/css/main.d64d4702.css",
+    "main.js": "/my-portfolio/static/js/main.5898d1f0.js",
+    "static/media/img5.png": "/my-portfolio/static/media/img5.bb945a5177e7c8344d19.png",
+    "static/media/sidd.jpeg": "/my-portfolio/static/media/sidd.ea0815bed4a5cafc80b3.jpeg",
+    "static/media/img3.png": "/my-portfolio/static/media/img3.f0e2e65703648048d7fc.png",
+    "static/media/Siddharth Borekar Resume1.pdf": "/my-portfolio/static/media/Siddharth Borekar Resume1.cacc4ef6e126b36ddd1f.pdf",
+    "index.html": "/my-portfolio/index.html",
+    "main.d64d4702.css.map": "/my-portfolio/static/css/main.d64d4702.css.map",
+    "main.5898d1f0.js.map": "/my-portfolio/static/js/main.5898d1f0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d64d4702.css",
+    "static/js/main.5898d1f0.js"
+  ]
+}
